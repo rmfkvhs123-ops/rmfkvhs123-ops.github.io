@@ -9,10 +9,10 @@
 <style>
 *{box-sizing:border-box}body{margin:0;color:#143832;background:#fafbf7;font:16px/1.75 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere}main,header,footer{max-width:968px;width:90%;margin:auto}header,footer{display:flex;justify-content:space-between;align-items:center;padding:25px 0}header b{display:flex;align-items:center;gap:9px;letter-spacing:-.06em;font-size:22px}a{color:#096454;text-underline-offset:5px}header a{text-decoration:none;font-weight:600}#intro{position:relative;isolation:isolate;background:#0c514f;color:white;border-radius:26px;overflow:hidden;padding:clamp(30px,6vw,65px)}#intro svg{position:absolute;bottom:0;right:0;width:54%;z-index:-1}#intro p{max-width:420px;margin:15px 0 0;color:#e5f7ef;font-size:17px}#intro span{letter-spacing:.16em;text-transform:uppercase;color:#a2e9d5;font-size:12px;font-weight:700}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.35;letter-spacing:-.05em}h1{font-size:clamp(30px,4.7vw,47px);margin-top:13px}h2{font-size:26px;margin-bottom:19px}h3{font-size:18px;margin-bottom:7px}#tips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;padding:46px 15px 54px}#tips p,details p{color:#46625c;font-size:16px}#help{padding:0 15px}details{border-top:1px solid #d7e2db;padding:18px 0}summary{cursor:pointer;font-size:17px;font-weight:650}details p{padding:11px 12px 0 20px}footer{margin-top:32px;padding:25px 15px 42px;border-top:1px solid #d7e2db;color:#58726c;font-size:14px}@media(max-width:700px){#tips{grid-template-columns:1fr;gap:25px;padding:32px 5px}#help{padding:0 5px}#intro{padding:32px 24px 130px}#intro svg{width:min(100%,370px)}header{padding:17px 0}footer{padding:24px 3px;font-size:13px}#intro p{font-size:16px}}
 #contact{margin:0 0 27px;padding:22px 24px;border-radius:18px;background:#e8f3ee;display:flex;align-items:center;gap:18px;flex-wrap:wrap;justify-content:space-between}#contact h3{margin:0 0 4px}#contact p{font-size:14px;color:#3a5f57}#contact a{padding:11px 17px;background:#0c514f;color:#fff;font-size:15px;font-weight:650;text-decoration:none;border-radius:11px;overflow-wrap:anywhere}#contact a:hover{background:#146c63}#contact a:focus-visible{outline:3px solid #b9772e;outline-offset:4px}#help{scroll-margin-top:18px}#help>h2{margin:0 0 18px}@media(max-width:620px){#contact{padding:19px;gap:12px}#contact a{display:block;width:100%;text-align:center}}
-</style>
+#privacy{margin:48px 0 0;padding:30px clamp(18px,4vw,40px);border:1px solid #dae6df;border-radius:22px;background:#fff;scroll-margin-top:22px}#privacy h3{margin:24px 0 6px}#privacy p{margin-bottom:8px;color:#345b52}#privacy small{color:#526b65}#privacy a{overflow-wrap:anywhere}#privacy h2{margin:8px 0 10px}#privacy ul{padding-left:20px}nav{display:flex;gap:16px;font-size:15px}header b{flex-shrink:0}@media(max-width:450px){nav{font-size:13px;gap:10px}header b{font-size:19px}}</style>
 </head>
 <body>
-<header><b><svg aria-hidden="true" width="26" height="30" viewBox="0 0 34 38"><path fill="#087a6a" d="M17 37C14 34 1 22 1 16a16 16 0 1 1 32 0c0 7-12 18-16 21Z"/><path fill="white" d="M5 21 13 9l6 8 4-5 6 9Z"/><circle cx="20.5" cy="7.8" r="2.6" fill="#ffd299"/></svg>여행한칸</b><a href="#help">도움말</a></header>
+<header><b><svg aria-hidden="true" width="26" height="30" viewBox="0 0 34 38"><path fill="#087a6a" d="M17 37C14 34 1 22 1 16a16 16 0 1 1 32 0c0 7-12 18-16 21Z"/><path fill="white" d="M5 21 13 9l6 8 4-5 6 9Z"/><circle cx="20.5" cy="7.8" r="2.6" fill="#ffd299"/></svg>여행한칸</b><nav><a href="#help">도움말</a><a href="#privacy">개인정보 처리방침</a></nav></header>
 <main>
 <section id="intro">
 <span>Travel Hankan</span>
@@ -28,11 +28,29 @@
 <section id="help"><div id="contact"><div><h3>여행한칸 고객지원</h3><p>이용 문의, 장소 정보 수정, 사진 및 개인정보 관련 요청을 보내 주세요.</p><p>비밀번호나 현재 위치 등 민감한 정보는 보내지 마세요.</p></div><a href="mailto:rmfkvhs123@gmail.com?subject=%EC%97%AC%ED%96%89%ED%95%9C%EC%B9%B8%20%EB%AC%B8%EC%9D%98">rmfkvhs123@gmail.com</a></div><h2>자주 묻는 질문</h2>
 <details open><summary>위치 권한 없이 사용할 수 있나요?</summary><p>네. 검색창에 도시나 장소 이름을 입력하세요. 거리가 필요할 때만 휴대폰 설정에서 여행한칸의 위치 권한을 허용해 주세요. 목록의 직선거리와 도로를 이용하는 실제 거리는 다를 수 있어요.</p></details>
 <details><summary>사진과 메뉴 가격이 실제와 다른 이유는 무엇인가요?</summary><p>해당 장소의 사진을 확인하지 못하면 유사한 장소나 음식 사진에 참고 표시를 붙여요. 가격과 운영 시간은 바뀔 수 있으니 방문 전 상세 화면의 출처나 지도에서 확인해 주세요.</p></details>
-<details><summary>사진이나 예보가 보이지 않아요.</summary><p>외부 사진, 지도와 강수 예보에는 인터넷 연결이 필요해요. 예보를 확인하기 어렵다면 일정 조건에서 ‘실내 우선’을 직접 선택할 수 있어요.</p></details>
-<details><summary>저장한 일정과 장소는 어떻게 지우나요?</summary><p>모바일 시험판은 최근 전체 일정 한 건과 저장한 장소를 기기에 보관해요. 일정만 지우려면 ‘내 여행패스’에서 체험 기록을 지우세요. 모두 지우려면 탐색 화면 하단 ‘개인정보와 무료 체험 안내’에서 삭제를 선택하세요.</p></details>
-<details><summary>시험판에서 여행패스를 열면 결제되나요?</summary><p>시험판은 전체 일정도 무료예요. 결제와 자동 갱신은 없어요. 외부 숙박 사이트에서 직접 진행하는 예약과 결제는 해당 서비스의 조건을 따릅니다.</p></details>
+<details><summary>여행패스는 언제 결제되나요?</summary><p>장소 탐색과 첫날 미리보기는 무료예요. 정식 iOS 앱에서 Apple 구매창을 통해 여행패스를 구매하면 한 여행의 전체 동선, 예상 경비, 저장과 공유가 열립니다. 한국 판매가는 4,900원이며 자동 갱신되지 않아요. 여행지와 출발일, 기간, 인원이 모두 같고 기존 일정이 남아 있으면 같은 기기에서 다시 구성할 수 있어요. 조건을 바꾼 새 여행에는 새 패스가 필요해요. TestFlight에서는 실제 요금이 청구되지 않습니다.</p></details>
+<details><summary>결제 후 일정이 안 열려요.</summary><p>다시 결제하기 전에 ‘일정 만들기’에서 ‘내 여행패스’를 열고 구매 내역 확인을 눌러 주세요. 완료되지 않은 결제를 다시 확인할 수 있어요. 이미 사용한 패스와 일정은 앱 삭제, 저장한 일정 삭제 또는 기기 변경 시 복구할 수 없으니 공유 기능으로 사본을 남겨 주세요. <a href="https://reportaproblem.apple.com/">Apple 환불 요청</a></p></details>
+<details><summary>사진과 날씨를 보려면 인터넷이 필요한가요?</summary><p>일부 사진과 외부 지도, 날씨 확인에는 인터넷이 필요합니다. 실내 장소가 좋다면 여행 조건에서 ‘실내 우선’을 선택할 수 있습니다. 영업시간과 이동 경로는 출발 전에 확인해 주세요.</p></details>
 </section>
+<section id="privacy"><small>여행한칸 iOS · 2026년 12월 20일 시행</small>
+<h2>개인정보 처리방침</h2>
+<p>여행한칸은 회원가입 없이 이용할 수 있습니다. 이 안내는 iOS 앱과 여행한칸 고객지원에 적용됩니다. 시험판과 정식 버전에 따라 사용할 수 있는 기능이 다릅니다.</p>
+<h3>기기에서 처리하는 정보</h3>
+<p>검색과 여행 조건 입력, 일정 생성, 저장 장소 관리는 기기 안에서 처리합니다. 여행한칸은 입력한 문장을 외부 AI 서비스로 보내지 않습니다. 내 주변 검색을 선택하고 권한을 허용할 때만 현재 위치를 받아 거리를 계산합니다. 위치 좌표는 여행한칸 서버에 저장하거나 광고에 제공하지 않습니다. iOS 설정에서 위치 권한을 변경할 수 있습니다.</p>
+<h3>기기 보관과 삭제</h3>
+<p>사용자가 저장한 장소, 여행 조건과 일정, 광고 선택, 미사용 패스와 중복 결제 처리를 막기 위한 거래 식별 기록은 기기에 보관합니다. ‘개인정보와 광고 설정’에서 저장한 장소를, ‘내 여행패스’에서 개별 일정을 지울 수 있습니다. 사용한 일정 삭제 시 해당 패스가 반환되지 않습니다. 앱을 삭제하면 기기의 앱 데이터도 지워집니다. 기기 백업과 복원은 기기 소유자의 Apple 설정에 따릅니다.</p>
+<h3>결제와 외부 서비스</h3>
+<p>구매는 Apple이 처리하며, 여행한칸은 카드번호나 은행 계좌 정보를 받지 않습니다. 구매 상품, 승인·취소 여부 및 거래 식별 정보를 기기에서 확인하여 해당 여행을 열고 중복 이용을 방지합니다. <a href="https://www.apple.com/kr/legal/privacy/">Apple 개인정보 보호 정책</a></p>
+<p>외부 사진을 불러오면 한국관광공사와 Wikimedia의 이미지 서버에 IP 주소, 요청한 사진 경로와 통신에 필요한 기기 정보가 전달될 수 있습니다. 지도·후기·날씨를 열면 목적지나 검색 지역이, 숙박 검색에는 목적지·일정·인원이 해당 서비스에 전달될 수 있습니다. 일정을 공유하면 선택한 앱이나 상대방이 공유 내용을 받습니다. 외부 사이트 및 앱은 각 서비스의 방침을 따릅니다.</p>
+<h3>선택한 경우에만 표시되는 배너 광고</h3>
+<p>만 14세 이상 이용자가 선택 동의한 경우에만 Google의 광고 동의 확인과 AdMob 배너 요청을 시작합니다. 거부해도 탐색과 구매를 이용할 수 있습니다. 앱의 ‘개인정보와 광고 설정’에서 ‘광고 설정’을 열어 동의를 철회하면 이후 광고 요청을 중지합니다. 만 14세 미만은 동의하지 않음을 선택해 주세요.</p>
+<p>Google LLC는 비개인 맞춤 광고 표시, 노출 빈도 조절, 부정 사용 방지, 분석과 오류 진단을 위해 IP 주소와 이에 따른 대략적인 지역, 기기 식별 정보, 광고 노출·반응, 앱 상호작용·성능·오류 정보를 처리할 수 있습니다. 광고 요청 시 네트워크를 통해 미국 등 Google의 서버가 위치한 국가로 전송될 수 있습니다. 여행한칸은 추적 권한이나 IDFA를 요청하지 않으며 기기의 현재 위치 좌표, 여행 일정과 구매 기록을 광고에 전달하지 않습니다.</p>
+<p>Google의 보관 기간은 정보의 종류와 처리 목적에 따라 다릅니다. <a href="https://policies.google.com/technologies/partner-sites?hl=ko">파트너 앱 정보 사용</a> · <a href="https://policies.google.com/technologies/retention?hl=ko">보관과 삭제</a> · <a href="https://support.google.com/policies/contact/general_privacy_form?hl=ko">Google 개인정보 문의</a></p>
+<h3>고객지원과 이용자 권리</h3>
+<p>문의를 보내면 이메일 주소와 문의 내용을 답변 및 오류 확인 목적으로 처리합니다. 문의가 해결되고 추가 보관이 필요하지 않으면 전자 기록을 삭제합니다. 법령상 보관 의무가 있는 자료는 해당 기간만 별도로 보관합니다. 민감한 정보나 결제 수단 정보는 보내지 마세요.</p>
+<p>열람, 정정, 삭제, 처리 정지나 동의 철회는 본인 또는 법정대리인이 아래로 요청할 수 있습니다. 여행한칸이 기기 내 데이터에 직접 접근할 수 없는 경우 삭제 방법을 안내합니다. 앱은 보호된 기기 저장소와 암호화된 네트워크 연결을 사용합니다. 방침이 바뀌면 이 페이지의 시행일과 내용을 갱신합니다.</p>
+<p>여행한칸 개인정보 및 광고 신고 담당 <a href="mailto:rmfkvhs123@gmail.com">rmfkvhs123@gmail.com</a></p></section>
 </main>
-<footer><b>여행한칸</b><span>모바일 시험판 이용 안내</span></footer>
+<footer><b>여행한칸</b><a href="#privacy">개인정보 처리방침</a></footer>
 </body>
 </html>
